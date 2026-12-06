@@ -7,6 +7,8 @@ metadata:
   tier: public
   version: 0.1.0
   status: candidate
+  module: domain
+  kind: flow
 ---
 
 # 原力小叙事

@@ -1,9 +1,12 @@
 ---
 name: yuanli-intent-convergence
-description: 意图收敛（原力底层方法）：一件事还说不清要什么时，用最少的问题把它收成一句可检查的目标和一条主线，再交给对应的入口或技能。只能由人主动调用。
+description: 意图收敛（原力底层方法）：一件事还说不清要什么时，用最少的问题把它收成一句可检查的目标和一条主线，再交给对应的入口或技能。
 disable-model-invocation: true
 metadata:
   tier: public
+  version: 1.0.0
+  module: foundation
+  kind: flow
 ---
 
 # 意图收敛

@@ -1,8 +1,11 @@
 ---
 name: yuanli-evidence-rules
-description: 验收三态与证据规则（原力底层方法）：给一个结论、一条回执或一次“做完了”的说法，判它是 PASS、BLOCKED 还是 NOT_RUN，并写明凭哪条原始记录。任何领域要核证据、写回执、宣布完成之前都可以用；模型可自行调用。
+description: 验收三态与证据规则（原力底层方法）：给一个结论、一条回执或一次“做完了”的说法，判它是 PASS、BLOCKED 还是 NOT_RUN，并写明凭哪条原始记录。任何领域要核证据、写回执、宣布完成之前都可以用。
 metadata:
   tier: public
+  version: 1.0.0
+  module: foundation
+  kind: discipline
 ---
 
 # 验收三态与证据规则

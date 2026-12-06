@@ -1,0 +1,49 @@
+# 原力 OS 配置模板（yuanli-os-setup 0.3.0）
+# 只放指针与规则，不放正典正文；实例值只写在工作空间自己的副本里，不提交到技能仓。
+schema: yuanli-os-setup/v0
+subject:
+  kind: owner            # owner | team | student | colleague
+  canon_commit: <正典仓的 40 位提交；没有正典仓留空>
+cornerstones:
+  wenmai:                # 原力文脉 = 一纸文脉
+    source: <投影位置>
+    three_seals: <版本>
+    tech: []             # 采纳技术
+    writer: <唯一写者>
+    sensitivity: <public | internal | private | restricted>
+    degraded: <读不到时怎么办>
+  brain:                 # 原力大脑 = 一个大脑
+    wiki: <路径>
+    index: <available | unavailable | degraded>   # 全文或向量检索索引，没有就写 unavailable
+    linkml: { root: <本体根>, extensions: [] }
+    knowledge_objects: <洞察、假设、实验、模式所在的库>
+    tech: []
+    writer: <唯一写者>
+    sensitivity: <...>
+    degraded: <...>
+  map:                   # 原力地图 = 一张地图
+    topics: <课题库>
+    cockpit: <驾驶舱>
+    cornerstone_field: <所属基石字段名>
+    tech: []
+    writer: <唯一写者>
+  chain:                 # 原力链路 = 一条链路
+    tracker: <任务跟踪>
+    schedules: <定时任务登记表>
+    receipts: <回执库>
+    tech: []
+    writer: <唯一写者>
+gate:
+  approval_view: <「等你批」位置>
+  frozen_predictions: <冻结预测账本>
+  authority: [autonomous, notify, request_approval, prohibited]
+beats:
+  day: <触发方式>
+  week: <触发方式>
+  quarter: <触发方式>
+loop:
+  proposer: <提案者由什么触发、读什么>
+skills_installed: []     # name@version
+receipt:
+  ready_state: <READY | READY_WITH_LIMITS | BLOCKED>
+  unavailable_sources: []

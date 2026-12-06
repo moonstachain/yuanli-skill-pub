@@ -5,6 +5,9 @@ disable-model-invocation: true
 metadata:
   tier: public
   public_description: 企业家、专家或项目定位模糊时使用：跳出旧品类比较，点名一个昂贵问题，用两句话说清你开创的新品类，并附证据边界与用户语言测试。
+  version: 1.0.0
+  module: wenmai
+  kind: flow
 ---
 
 # 两句话品类独创 Skill v1

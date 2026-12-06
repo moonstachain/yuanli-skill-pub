@@ -1,0 +1,6 @@
+interface:
+  display_name: "原力 OS 开机"
+  short_description: "新工作空间跑一次：登记四基石在哪、用什么技术、谁能写、哪道门要人批，下游原力技能只读这份配置"
+  default_prompt: "用 $yuanli-os-setup 给这个工作空间开机，登记原力 OS 配置。"
+policy:
+  allow_implicit_invocation: false

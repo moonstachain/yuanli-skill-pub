@@ -1,27 +1,27 @@
 {
   "schema": "yuanli-release-v1",
   "tier": "public",
-  "source_commit": "52e3729",
+  "source_commit": "a019645",
   "skills": [
     {
       "name": "yuanli-category-two-sentence",
       "tier": "public",
-      "version": null
+      "version": "1.0.0"
     },
     {
       "name": "yuanli-evidence-rules",
       "tier": "public",
-      "version": null
+      "version": "1.0.0"
     },
     {
       "name": "yuanli-information-value",
       "tier": "public",
-      "version": null
+      "version": "1.0.0"
     },
     {
       "name": "yuanli-intent-convergence",
       "tier": "public",
-      "version": null
+      "version": "1.0.0"
     },
     {
       "name": "yuanli-crystal",
@@ -29,10 +29,33 @@
       "version": "0.2.0"
     },
     {
+      "name": "yuanli-os-setup",
+      "tier": "public",
+      "version": "0.3.0"
+    },
+    {
       "name": "yuanli-small-narrative",
       "tier": "public",
       "version": "0.1.0"
     }
   ],
+  "docs": [
+    "docs/skills/yuanli-category-two-sentence.md",
+    "docs/skills/yuanli-evidence-rules.md",
+    "docs/skills/yuanli-information-value.md",
+    "docs/skills/yuanli-intent-convergence.md",
+    "docs/skills/yuanli-crystal.md",
+    "docs/skills/yuanli-os-setup.md",
+    "docs/skills/yuanli-small-narrative.md",
+    "guide/second-brain/01-为什么你需要第二大脑.md",
+    "guide/second-brain/02-它能为你做什么.md",
+    "guide/second-brain/04-企业家的一天.md",
+    "guide/second-brain/05-怎么喂养它.md",
+    "guide/second-brain/06-三条规矩保护你.md",
+    "guide/second-brain/07-你的护城河.md",
+    "guide/second-brain/08-常见问题.md",
+    "guide/second-brain/README.md"
+  ],
+  "released_on": "2026-12-07",
   "note": "由正典仓生成的只读发行物；修改请回正典仓。推送前须匿名巡检并经人批。"
 }

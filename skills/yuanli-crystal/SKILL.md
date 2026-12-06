@@ -7,6 +7,8 @@ metadata:
   status: candidate
   tier: public
   public_description: 任何需求、课题、方案或选型，先查你自己已经想过、做过、踩过的，再对照 GitHub、前沿研究与行业实践，压成一张能直接拍板的结晶卡。用于原力结晶、深度研究、先查再定。
+  module: brain
+  kind: flow
 ---
 
 # 原力结晶（Yuanli Crystal）
