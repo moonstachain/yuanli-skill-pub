@@ -1,0 +1,6 @@
+interface:
+  display_name: "信息审美五层｜纵向到底"
+  short_description: "以真实细节形成整体取舍，以假设、验证、内化检验后续方法变化"
+  default_prompt: "使用 $yuanli-information-value，依细节、特征、观点、洞察、全局最优深化关键问题；按信息三法印检查范围与反馈，不强制所有任务走满五层。"
+policy:
+  allow_implicit_invocation: false

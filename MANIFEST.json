@@ -1,0 +1,38 @@
+{
+  "schema": "yuanli-release-v1",
+  "tier": "public",
+  "source_commit": "52e3729",
+  "skills": [
+    {
+      "name": "yuanli-category-two-sentence",
+      "tier": "public",
+      "version": null
+    },
+    {
+      "name": "yuanli-evidence-rules",
+      "tier": "public",
+      "version": null
+    },
+    {
+      "name": "yuanli-information-value",
+      "tier": "public",
+      "version": null
+    },
+    {
+      "name": "yuanli-intent-convergence",
+      "tier": "public",
+      "version": null
+    },
+    {
+      "name": "yuanli-crystal",
+      "tier": "public",
+      "version": "0.2.0"
+    },
+    {
+      "name": "yuanli-small-narrative",
+      "tier": "public",
+      "version": "0.1.0"
+    }
+  ],
+  "note": "由正典仓生成的只读发行物；修改请回正典仓。推送前须匿名巡检并经人批。"
+}

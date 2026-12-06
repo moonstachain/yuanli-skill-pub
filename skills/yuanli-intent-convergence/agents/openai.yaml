@@ -1,0 +1,6 @@
+interface:
+  display_name: "意图收敛"
+  short_description: "用最少的问题把一件说不清的事收成一句可检查的目标和一条主线"
+  default_prompt: "请用 $yuanli-intent-convergence 帮我把这件事问清楚、收成一句目标：……"
+policy:
+  allow_implicit_invocation: false

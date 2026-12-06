@@ -1,0 +1,4 @@
+interface:
+  display_name: "验收三态与证据规则"
+  short_description: "判一个结论或回执是 PASS、BLOCKED 还是 NOT_RUN，并写明凭哪条原始记录"
+  default_prompt: "请用 $yuanli-evidence-rules 核一下这个说法有没有原始记录支撑，按三态出回执：……"

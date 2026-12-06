@@ -1,0 +1,6 @@
+interface:
+  display_name: "原力结晶"
+  short_description: "提一个需求，先挖自己的历史，再对照 GitHub、前沿与实践，压成一张能拍板的结晶卡"
+  default_prompt: "用 $yuanli-crystal 对这个课题做四源深研，交付一张结晶卡。"
+policy:
+  allow_implicit_invocation: false
