@@ -24,9 +24,9 @@ claude plugin install yuanli-skills@yuanli
 ## 为什么有这些技能
 
 1. **说不清要什么，AI 做成了别的。** 需求一句话丢给 AI，它按最常见的理解做完了，但那不是你要的。先开机登记你的工作空间，再把意图收敛成一句可检查的目标；做完按验收三态核证据。对应：`yuanli-evidence-rules`、`yuanli-intent-convergence`、`yuanli-os-setup`。
-2. **AI 写出来不像你，越用越平均。** AI 的默认产出是所有人的平均值，用得越多，你的东西越像别人的。用清楚的标准判断什么算好，用两句话说清你和别人哪里不同。对应：`yuanli-category-two-sentence`、`yuanli-information-value`。
+2. **AI 写出来不像你，越用越平均。** AI 的默认产出是所有人的平均值，用得越多，你的东西越像别人的。用清楚的标准判断什么算好，用两句话说清你和别人哪里不同。对应：`yuanli-information-value`。
 3. **想过、踩过的坑，下次查不到。** 每次都从零开始，上个月想清楚的判断这次一个都用不上。先查你自己已经想过、做过、踩过的，再看外部，压成一张能拍板的卡。对应：`yuanli-crystal`。
-4. **内容讲了很多，没人带走一个判断。** 素材很多，讲完观众记不住你想改变他什么。一条内容只推进一个判断，落到一个能做的动作。对应：`yuanli-small-narrative`。
+4. **内容讲了很多，没人带走一个判断。** 素材很多，讲完观众记不住你想改变他什么。一条内容只推进一个判断，落到一个能做的动作。对应：`yuanli-category-two-sentence`、`yuanli-small-narrative`。
 
 ## 技能参考
 
@@ -53,7 +53,6 @@ claude plugin install yuanli-skills@yuanli
 
 | 技能 | 用来做什么 | 版本 |
 | --- | --- | --- |
-| [yuanli-category-two-sentence](skills/yuanli-category-two-sentence/SKILL.md) · [说明](docs/skills/yuanli-category-two-sentence.md) | 企业家、专家或项目定位模糊时使用：跳出旧品类比较，点名一个昂贵问题，用两句话说清你开创的新品类，并附证据边界与用户语言测试。 | 1.0.0 |
 | [yuanli-information-value](skills/yuanli-information-value/SKILL.md) · [说明](docs/skills/yuanli-information-value.md) | 原力信息审美五层：细节、特征、观点、洞察、全局最优。 | 1.0.0 |
 
 ### 原力大脑：你想过、做过、说过什么
@@ -70,6 +69,7 @@ claude plugin install yuanli-skills@yuanli
 
 | 技能 | 用来做什么 | 版本 |
 | --- | --- | --- |
+| [yuanli-category-two-sentence](skills/yuanli-category-two-sentence/SKILL.md) · [说明](docs/skills/yuanli-category-two-sentence.md) | 企业家、专家或项目定位模糊时使用：跳出旧品类比较，点名一个昂贵问题，用 3 到 6 个问题把你说成两句话，产出一页纸品类卡，附证据边界与用户语言测试。 | 2.0.1 |
 | [yuanli-small-narrative](skills/yuanli-small-narrative/SKILL.md) · [说明](docs/skills/yuanli-small-narrative.md) | 原力小叙事：把素材、案例或概念写成只推进一个判断的短视频口播、短文或课程片段，也可拆解、改写和诊断现有内容。 | 0.1.1 |
 
 ## 延伸阅读

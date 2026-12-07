@@ -1,6 +1,6 @@
 interface:
   display_name: "品类两句话"
-  short_description: "把模糊定位压成两句话品类独创表达，附证据边界与用户语言测试"
+  short_description: "3 到 6 个问题把定位说成两句话，出一页品类卡和带去下一关的输入包"
   default_prompt: "请用 $yuanli-category-two-sentence 帮这个项目写品类两句话：……"
 policy:
   allow_implicit_invocation: false
