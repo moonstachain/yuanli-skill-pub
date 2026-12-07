@@ -3,7 +3,7 @@ name: yuanli-os-setup
 description: "原力 OS 开机：在一个新工作空间跑一次，登记你的原力文脉、原力大脑、原力地图、原力链路各在哪、用什么工具、谁能写，以及哪些动作要等你批，写成一份配置供其他原力技能读取。只配置，不干活。"
 disable-model-invocation: true
 metadata:
-  version: 0.3.0
+  version: 0.3.1
   status: candidate
   tier: public
   public_description: 原力 OS 开机：在一个新工作空间跑一次，登记你的原力文脉、原力大脑、原力地图、原力链路各在哪、用什么工具、谁能写，以及哪些动作要等你批，写成一份配置供其他原力技能读取。只配置，不干活。

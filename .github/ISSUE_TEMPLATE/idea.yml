@@ -1,0 +1,36 @@
+name: 改进建议
+description: 对已有技能的一处改动，来自你真实用过时碰到的问题。一条只提一处。
+labels: [enhancement, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只收两类建议都满足的：一是你在真实使用里碰到了问题，不是设想；二是改动对所有人都成立，不是个人习惯的配置项。新技能的想法暂不收。
+  - type: dropdown
+    id: skill
+    attributes:
+      label: 改哪个技能
+      options:
+        - yuanli-category-two-sentence
+        - yuanli-crystal
+        - yuanli-evidence-rules
+        - yuanli-information-value
+        - yuanli-intent-convergence
+        - yuanli-os-setup
+        - yuanli-small-narrative
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 碰到了什么问题
+      description: 哪次真实使用、你让它做什么、它怎么做的、为什么不对。写上在哪里用的。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 建议怎么改
+      description: 能解决问题的最小改动。描述就好，不用贴整份改写后的 SKILL.md。
+    validations:
+      required: true

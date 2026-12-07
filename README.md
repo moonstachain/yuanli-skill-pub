@@ -4,7 +4,14 @@
 
 ## 三步上手
 
-**第一步，安装。** 把 `skills/` 下想要的技能文件夹整个复制过去，`references/` 一起带上。
+**第一步，安装。**用 Claude Code 的插件一次装好全部技能，以后发新版会自动更新：
+
+```
+claude plugin marketplace add moonstachain/yuanli-skill-pub
+claude plugin install yuanli-skills@yuanli
+```
+
+不用插件也可以手动装：把 `skills/` 下想要的技能文件夹整个复制过去，`references/` 一起带上。
 
 - Claude Code：放到项目的 `.claude/skills/` 或 `~/.claude/skills/`。
 - Codex：放到你的技能目录。
@@ -32,7 +39,7 @@
 | 技能 | 用来做什么 | 版本 |
 | --- | --- | --- |
 | [yuanli-intent-convergence](skills/yuanli-intent-convergence/SKILL.md) · [说明](docs/skills/yuanli-intent-convergence.md) | 意图收敛（原力底层方法）：一件事还说不清要什么时，用最少的问题把它收成一句可检查的目标和一条主线，再交给对应的入口或技能。 | 1.0.0 |
-| [yuanli-os-setup](skills/yuanli-os-setup/SKILL.md) · [说明](docs/skills/yuanli-os-setup.md) | 原力 OS 开机：在一个新工作空间跑一次，登记你的原力文脉、原力大脑、原力地图、原力链路各在哪、用什么工具、谁能写，以及哪些动作要等你批，写成一份配置供其他原力技能读取。 | 0.3.0 |
+| [yuanli-os-setup](skills/yuanli-os-setup/SKILL.md) · [说明](docs/skills/yuanli-os-setup.md) | 原力 OS 开机：在一个新工作空间跑一次，登记你的原力文脉、原力大脑、原力地图、原力链路各在哪、用什么工具、谁能写，以及哪些动作要等你批，写成一份配置供其他原力技能读取。 | 0.3.1 |
 
 **纪律（AI 可以自己用）**
 
@@ -55,7 +62,7 @@
 
 | 技能 | 用来做什么 | 版本 |
 | --- | --- | --- |
-| [yuanli-crystal](skills/yuanli-crystal/SKILL.md) · [说明](docs/skills/yuanli-crystal.md) | 任何需求、课题、方案或选型，先查你自己已经想过、做过、踩过的，再对照 GitHub、前沿研究与行业实践，压成一张能直接拍板的结晶卡。 | 0.2.0 |
+| [yuanli-crystal](skills/yuanli-crystal/SKILL.md) · [说明](docs/skills/yuanli-crystal.md) | 任何需求、课题、方案或选型，先查你自己已经想过、做过、踩过的，再对照 GitHub、前沿研究与行业实践，压成一张能直接拍板的结晶卡。 | 0.2.1 |
 
 ### 业务领域包：具体一门生意怎么跑
 
@@ -63,7 +70,7 @@
 
 | 技能 | 用来做什么 | 版本 |
 | --- | --- | --- |
-| [yuanli-small-narrative](skills/yuanli-small-narrative/SKILL.md) · [说明](docs/skills/yuanli-small-narrative.md) | 原力小叙事：把素材、案例或概念写成只推进一个判断的短视频口播、短文或课程片段，也可拆解、改写和诊断现有内容。 | 0.1.0 |
+| [yuanli-small-narrative](skills/yuanli-small-narrative/SKILL.md) · [说明](docs/skills/yuanli-small-narrative.md) | 原力小叙事：把素材、案例或概念写成只推进一个判断的短视频口播、短文或课程片段，也可拆解、改写和诊断现有内容。 | 0.1.1 |
 
 ## 延伸阅读
 
@@ -71,8 +78,8 @@
 
 ## 版本与更新
 
-每个技能的版本写在它的 `SKILL.md` 里，本次发行的清单见 [MANIFEST.json](MANIFEST.json)，每次发行的变化见 [CHANGELOG.md](CHANGELOG.md)。
+每个技能的版本写在它的 `SKILL.md` 里，整套插件的版本取发行日期（如 2026.12.7），本次发行的清单见 [MANIFEST.json](MANIFEST.json)，每次发行的变化见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 反馈
 
-本仓由原力正典自动生成，只读，不收 PR。用错了、漏了一步，请提 Issue 并附上能复现的真实情况；新技能的想法暂不收。
+本仓由原力正典自动生成，只读，不收 PR。用错了、漏了一步，请用 [Issue 模板](https://github.com/moonstachain/yuanli-skill-pub/issues/new/choose) 提：「技能出错」写能复现的真实情况，「改进建议」写你在真实使用里碰到的问题；新技能的想法暂不收。

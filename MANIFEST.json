@@ -1,7 +1,7 @@
 {
   "schema": "yuanli-release-v1",
   "tier": "public",
-  "source_commit": "a019645",
+  "source_commit": "6ea2b15",
   "skills": [
     {
       "name": "yuanli-category-two-sentence",
@@ -26,17 +26,17 @@
     {
       "name": "yuanli-crystal",
       "tier": "public",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "name": "yuanli-os-setup",
       "tier": "public",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "name": "yuanli-small-narrative",
       "tier": "public",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ],
   "docs": [

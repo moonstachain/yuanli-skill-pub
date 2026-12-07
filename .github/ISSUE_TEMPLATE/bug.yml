@@ -1,0 +1,59 @@
+name: 技能出错
+description: 某个技能在一次真实使用里做错了。一个问题提一条。
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先写能复现的步骤，越短越好。如果是 AI 帮你写的，发之前删到只剩复现步骤。
+  - type: dropdown
+    id: skill
+    attributes:
+      label: 哪个技能
+      options:
+        - yuanli-category-two-sentence
+        - yuanli-crystal
+        - yuanli-evidence-rules
+        - yuanli-information-value
+        - yuanli-intent-convergence
+        - yuanli-os-setup
+        - yuanli-small-narrative
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 插件版本（如 2026.12.7），或技能 SKILL.md 里的 version。
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: 在哪里用的
+      description: 如 Claude Code 2.1、Codex、claude.ai；插件安装还是手动复制。
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 你说了什么、技能做了什么。贴出相关的对话片段，去掉隐私。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望它怎么做
+      description: 以及 SKILL.md 里哪一句是这么说的（如果有）。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 自查
+      options:
+        - label: 这一条只讲一个问题。
+          required: true
+        - label: 我搜过已有的 Issue，没有重复。
+          required: true
