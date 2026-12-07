@@ -1,12 +1,12 @@
 {
   "schema": "yuanli-release-v1",
   "tier": "public",
-  "source_commit": "cd4a59b",
+  "source_commit": "aa4207b",
   "skills": [
     {
       "name": "yuanli-category-two-sentence",
       "tier": "public",
-      "version": "2.0.1"
+      "version": "2.1.0"
     },
     {
       "name": "yuanli-evidence-rules",

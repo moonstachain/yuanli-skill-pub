@@ -2,6 +2,10 @@
 
 由正典仓的发行脚本生成，最新的在上面。
 
+## 2026-12-07（来源 aa4207b）
+
+- `yuanli-category-two-sentence` 2.0.1 → 2.1.0
+
 ## 2026-12-07（来源 cd4a59b）
 
 - `yuanli-category-two-sentence` 1.0.0 → 2.0.1

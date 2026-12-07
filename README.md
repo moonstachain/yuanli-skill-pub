@@ -69,7 +69,7 @@ claude plugin install yuanli-skills@yuanli
 
 | 技能 | 用来做什么 | 版本 |
 | --- | --- | --- |
-| [yuanli-category-two-sentence](skills/yuanli-category-two-sentence/SKILL.md) · [说明](docs/skills/yuanli-category-two-sentence.md) | 企业家、专家或项目定位模糊时使用：跳出旧品类比较，点名一个昂贵问题，用 3 到 6 个问题把你说成两句话，产出一页纸品类卡，附证据边界与用户语言测试。 | 2.0.1 |
+| [yuanli-category-two-sentence](skills/yuanli-category-two-sentence/SKILL.md) · [说明](docs/skills/yuanli-category-two-sentence.md) | 企业家、专家或项目定位模糊时使用：跳出旧品类比较，点名一个昂贵问题，用 3 到 6 个问题把你说成两句话，产出一页纸品类卡，附证据边界与用户语言测试。 | 2.1.0 |
 | [yuanli-small-narrative](skills/yuanli-small-narrative/SKILL.md) · [说明](docs/skills/yuanli-small-narrative.md) | 原力小叙事：把素材、案例或概念写成只推进一个判断的短视频口播、短文或课程片段，也可拆解、改写和诊断现有内容。 | 0.1.1 |
 
 ## 延伸阅读
