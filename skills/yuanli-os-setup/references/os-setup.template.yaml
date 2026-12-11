@@ -1,4 +1,4 @@
-# 原力 OS 配置模板（yuanli-os-setup 0.3.0）
+# 原力 OS 配置模板（yuanli-os-setup 0.4.0）
 # 只放指针与规则，不放正典正文；实例值只写在工作空间自己的副本里，不提交到技能仓。
 schema: yuanli-os-setup/v0
 subject:
@@ -43,6 +43,16 @@ beats:
   quarter: <触发方式>
 loop:
   proposer: <提案者由什么触发、读什么>
+portal:                  # 仅「升级已有门户」模式填；新开机可省略
+  portal_id: <门户注册表里的编号>
+  home: <门户首页链接>
+  registry_row: <注册表那一行>
+  domain_packs: []       # 领域包名，第一版只填 D1 范围与结果、D4 技能组合、D9 验收样例
+  sources: []            # 每项 { name, mode: read_only, residency }，境内数据写明不出境
+  collab_channel: <协作群位置>
+  writer: <唯一写者，例如执行层智能体>
+  readers: []            # 只读智能体
+  human_review: true     # 写入一律人审
 skills_installed: []     # name@version
 receipt:
   ready_state: <READY | READY_WITH_LIMITS | BLOCKED>

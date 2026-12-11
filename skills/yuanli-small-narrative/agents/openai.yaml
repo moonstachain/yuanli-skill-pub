@@ -1,6 +1,0 @@
-interface:
-  display_name: "原力小叙事"
-  short_description: "从具体困境出发，用证据更新一个判断，写成能验证、可回写的叙事"
-  default_prompt: "用 $yuanli-small-narrative 把这份素材写成一次判断更新，交付自然成稿、证据边界和一个验证动作。"
-policy:
-  allow_implicit_invocation: false

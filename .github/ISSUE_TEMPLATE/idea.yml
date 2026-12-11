@@ -17,7 +17,6 @@ body:
         - yuanli-information-value
         - yuanli-intent-convergence
         - yuanli-os-setup
-        - yuanli-small-narrative
     validations:
       required: true
   - type: textarea

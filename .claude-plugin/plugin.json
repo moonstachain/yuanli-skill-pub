@@ -1,6 +1,6 @@
 {
   "name": "yuanli-skills",
-  "version": "2026.12.7",
+  "version": "2026.12.11",
   "description": "原力 Skill 公开版：把真实工作里的方法变成 AI 能调用的技能——意图收敛、验收三态、原力结晶、开机配置等。",
   "author": {
     "name": "原力"
@@ -21,7 +21,6 @@
     "./skills/yuanli-evidence-rules",
     "./skills/yuanli-information-value",
     "./skills/yuanli-intent-convergence",
-    "./skills/yuanli-os-setup",
-    "./skills/yuanli-small-narrative"
+    "./skills/yuanli-os-setup"
   ]
 }
